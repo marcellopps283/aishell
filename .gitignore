@@ -1,0 +1,6 @@
+/target
+/.agents
+*.exe
+*.pdb
+*.log
+.DS_Store
